@@ -1,9 +1,14 @@
 {
-  "version": "0.5.0",
-  "fecha": "2026-11-28",
+  "version": "0.15.0",
+  "fecha": "2026-12-11",
   "novedades": [
-    "Aviso de versión nueva en el icono, en el análisis y en Opciones",
-    "Gráficos interactivos y repaso del análisis y del informe (0.4.0)"
+    "Guardar la tasación en tu histórico de la app de Tasación VO (0.15.0)",
+    "Valor de referencia (Eurotax, GANVAM o BCA) y diferencia con la venta y la oferta (0.14.0)",
+    "Informe descargado más claro: veredicto arriba y mejor lectura en el móvil (0.13.0)",
+    "Más portales: autoscout24 y milanuncios, sin anuncios repetidos (0.9.0 a 0.12.0)",
+    "Página de análisis con el avance de cada portal y el informe a dos columnas (0.11.0)",
+    "Memoria de anuncios: bajadas de precio y coches retirados entre tasaciones (0.8.0)",
+    "Puesto de tu precio entre coches de km parecidos y días publicados (0.7.0)"
   ],
-  "descarga": ""
+  "descarga": "https://tasacion-vo.gruposafamotor.net/version"
 }
